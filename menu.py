@@ -6,14 +6,17 @@ class Menu:
 
     def jalankan(self):
         while True:
+            print("\n")
             print("=== DATA MAHASISWA ===")
             print("1. Tambah Mahasiswa")
             print("2. Cari Mahasiswa")
             print("3. Hapus Mahasiswa")
             print("0. Keluar")
 
+            print("\n")
             pilihan = input("Pilih menu: ")
 
+            print("\n")
             if pilihan == "1":
                 nim = input("NIM: ")
                 nama = input("Nama: ")
